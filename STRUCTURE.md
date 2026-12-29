@@ -15,7 +15,10 @@
 | `tools/` | `on.py` (a law on a given day) and the build checks |
 
 Each act folder holds one file per section or article (`sec-001.md`, `art-0001.md`; the width follows the act's
-highest number), `preamble.md` where the act has one, and a `README.md` listing its provisions. The year in a folder
+highest number), `preamble.md` where the act has one, and a `README.md` listing its provisions. Where an
+act numbers its sections afresh, the later series have folders of their own: named after the Book or Title where the
+record has the heading (`eo/1987/292/book-4/title-03/sec-001.md`), else numbered in the order the page prints them
+(`pd/1973/252/series-2/sec-001.md` is the second Section 1 of Presidential Decree No. 252). The year in a folder
 name is the year the act took effect. No folder holds more than 1,000 entries.
 
 Case law is in the private companion repository `lexifina/philippines-law-caselaw`.

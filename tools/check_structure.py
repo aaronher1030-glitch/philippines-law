@@ -110,11 +110,11 @@ def inspect(folder: Path, files: list[str]) -> dict:
         seen = stated((folder / name).read_text(encoding='utf-8', errors='replace'), rx)
         if len(seen) > held:
             held, holding = len(seen), name
-        for num, quoted in seen:
+        for i, (num, quoted) in enumerate(seen):
             if quoted:
                 continue
             where.setdefault(head, {}).setdefault(num, set()).add(name)
-            if num == 1 and n > 1:
+            if num == 1 and n > 1 and i:     # a section printed under a wrong number opens no series
                 restart.append(name)
     every = [n for d in own.values() for n in d]
     lo, hi = min(every), max(every)
