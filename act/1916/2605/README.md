@@ -15,6 +15,7 @@ Act 2605 · 1 versions, from 1916-02-04 (latest in force: 1916-02-04) · <https:
 | Section 9 | [sec-009.md](sec-009.md) | 0 |  |
 | Section 10 | [sec-010.md](sec-010.md) | 0 |  |
 | Section 11 | [sec-011.md](sec-011.md) | 0 |  |
+| Section 12 | [sec-012.md](sec-012.md) | 0 |  |
 | Section 13 | [sec-013.md](sec-013.md) | 0 |  |
 | Section 14 | [sec-014.md](sec-014.md) | 0 |  |
 | Section 15 | [sec-015.md](sec-015.md) | 0 |  |

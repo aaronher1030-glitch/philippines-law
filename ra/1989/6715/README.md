@@ -38,6 +38,7 @@ RA 6715 · 1 versions, from 1989-03-21 (latest in force: 1989-03-21) · <https:/
 | Section 31 | [sec-031.md](sec-031.md) | 0 |  |
 | Section 32 | [sec-032.md](sec-032.md) | 0 |  |
 | Section 33 | [sec-033.md](sec-033.md) | 0 |  |
+| Section 34 | [sec-034.md](sec-034.md) | 0 |  |
 | Section 35 | [sec-035.md](sec-035.md) | 0 |  |
 | Section 36 | [sec-036.md](sec-036.md) | 0 |  |
 | Section 37 | [sec-037.md](sec-037.md) | 0 |  |

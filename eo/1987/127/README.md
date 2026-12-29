@@ -47,6 +47,12 @@ EO 127 (1987) · 1 versions, from 1987-04-27 (latest in force: 1987-04-27) · <h
 | Section 40 | [sec-040.md](sec-040.md) | 0 |  |
 | Section 41 | [sec-041.md](sec-041.md) | 0 |  |
 | Section 42 | [sec-042.md](sec-042.md) | 0 |  |
+| Section 43 | [sec-043.md](sec-043.md) | 0 |  |
+| Section 44 | [sec-044.md](sec-044.md) | 0 |  |
+| Section 45 | [sec-045.md](sec-045.md) | 0 |  |
+| Section 46 | [sec-046.md](sec-046.md) | 0 |  |
+| Section 47 | [sec-047.md](sec-047.md) | 0 |  |
+| Section 48 | [sec-048.md](sec-048.md) | 0 |  |
 | Section 49 | [sec-049.md](sec-049.md) | 0 |  |
 | Section 50 | [sec-050.md](sec-050.md) | 0 |  |
 | Section 51 | [sec-051.md](sec-051.md) | 0 |  |

@@ -11,4 +11,8 @@ RA 11459 · 1 versions, from 2019-12-10 (latest in force: 2019-12-10) · <https:
 | Section 4 | [sec-004.md](sec-004.md) | 0 |  |
 | Section 5 | [sec-005.md](sec-005.md) | 0 |  |
 | Section 6 | [sec-006.md](sec-006.md) | 0 |  |
-| Section 41 | [sec-041.md](sec-041.md) | 0 |  |
+| Section 7 | [sec-007.md](sec-007.md) | 0 |  |
+| Section 8 | [sec-008.md](sec-008.md) | 0 |  |
+| Section 9 | [sec-009.md](sec-009.md) | 0 |  |
+| Section 10 | [sec-010.md](sec-010.md) | 0 |  |
+| Section 11 | [sec-011.md](sec-011.md) | 0 |  |

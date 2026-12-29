@@ -60,4 +60,9 @@ RA 10919 · 1 versions, from 2016-09-06 (latest in force: 2016-09-06) · <https:
 | Section 53 | [sec-053.md](sec-053.md) | 0 |  |
 | Section 54 | [sec-054.md](sec-054.md) | 0 |  |
 | Section 55 | [sec-055.md](sec-055.md) | 0 |  |
-| Section 66 | [sec-066.md](sec-066.md) | 0 |  |
+| Section 56 | [sec-056.md](sec-056.md) | 0 |  |
+| Section 57 | [sec-057.md](sec-057.md) | 0 |  |
+| Section 58 | [sec-058.md](sec-058.md) | 0 |  |
+| Section 59 | [sec-059.md](sec-059.md) | 0 |  |
+| Section 60 | [sec-060.md](sec-060.md) | 0 |  |
+| Section 61 | [sec-061.md](sec-061.md) | 0 |  |

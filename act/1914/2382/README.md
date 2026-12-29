@@ -11,4 +11,5 @@ Act 2382 · 1 versions, from 1914-02-28 (latest in force: 1914-02-28) · <https:
 | Section 4 | [sec-004.md](sec-004.md) | 0 |  |
 | Section 5 | [sec-005.md](sec-005.md) | 0 |  |
 | Section 6 | [sec-006.md](sec-006.md) | 0 |  |
-| Section 16 | [sec-016.md](sec-016.md) | 0 |  |
+| Section 7 | [sec-007.md](sec-007.md) | 0 |  |
+| Section 8 | [sec-008.md](sec-008.md) | 0 |  |

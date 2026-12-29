@@ -22,5 +22,16 @@ PD 813 · 1 versions, from 1975-10-17 (latest in force: 1975-10-17) · <https://
 | Section 15 | [sec-015.md](sec-015.md) | 0 |  |
 | Section 16 | [sec-016.md](sec-016.md) | 0 |  |
 | Section 17 | [sec-017.md](sec-017.md) | 0 |  |
+| Section 18 | [sec-018.md](sec-018.md) | 0 |  |
+| Section 19 | [sec-019.md](sec-019.md) | 0 |  |
+| Section 20 | [sec-020.md](sec-020.md) | 0 |  |
+| Section 21 | [sec-021.md](sec-021.md) | 0 |  |
+| Section 22 | [sec-022.md](sec-022.md) | 0 |  |
+| Section 23 | [sec-023.md](sec-023.md) | 0 |  |
+| Section 24 | [sec-024.md](sec-024.md) | 0 |  |
+| Section 25 | [sec-025.md](sec-025.md) | 0 |  |
 | Section 26 | [sec-026.md](sec-026.md) | 0 |  |
-| Section 31 | [sec-031.md](sec-031.md) | 0 |  |
+| Section 27 | [sec-027.md](sec-027.md) | 0 |  |
+| Section 28 | [sec-028.md](sec-028.md) | 0 |  |
+| Section 29 | [sec-029.md](sec-029.md) | 0 |  |
+| Section 30 | [sec-030.md](sec-030.md) | 0 |  |

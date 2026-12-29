@@ -63,4 +63,9 @@ RA 9434 · 1 versions, from 2007-06-29 (latest in force: 2007-06-29) · <https:/
 | Section 56 | [sec-056.md](sec-056.md) | 0 |  |
 | Section 57 | [sec-057.md](sec-057.md) | 0 |  |
 | Section 58 | [sec-058.md](sec-058.md) | 0 |  |
-| Section 69 | [sec-069.md](sec-069.md) | 0 |  |
+| Section 59 | [sec-059.md](sec-059.md) | 0 |  |
+| Section 60 | [sec-060.md](sec-060.md) | 0 |  |
+| Section 61 | [sec-061.md](sec-061.md) | 0 |  |
+| Section 62 | [sec-062.md](sec-062.md) | 0 |  |
+| Section 63 | [sec-063.md](sec-063.md) | 0 |  |
+| Section 64 | [sec-064.md](sec-064.md) | 0 |  |

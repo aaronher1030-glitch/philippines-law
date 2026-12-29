@@ -24,6 +24,7 @@ Act 3030 · 1 versions, from 1922-03-09 (latest in force: 1922-03-09) · <https:
 | Section 17 | [sec-017.md](sec-017.md) | 0 |  |
 | Section 18 | [sec-018.md](sec-018.md) | 0 |  |
 | Section 19 | [sec-019.md](sec-019.md) | 0 |  |
+| Section 20 | [sec-020.md](sec-020.md) | 0 |  |
 | Section 21 | [sec-021.md](sec-021.md) | 0 |  |
 | Section 22 | [sec-022.md](sec-022.md) | 0 |  |
 | Section 23 | [sec-023.md](sec-023.md) | 0 |  |

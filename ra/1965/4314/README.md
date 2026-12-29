@@ -6,4 +6,4 @@ RA 4314 · 1 versions, from 1965-06-19 (latest in force: 1965-06-19) · <https:/
 | --- | --- | ---: | --- |
 | Preamble | [preamble.md](preamble.md) | 0 |  |
 | Section 1 | [sec-001.md](sec-001.md) | 0 |  |
-| Section 24 | [sec-024.md](sec-024.md) | 0 |  |
+| Section 2 | [sec-002.md](sec-002.md) | 0 |  |

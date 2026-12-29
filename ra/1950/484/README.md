@@ -10,3 +10,4 @@ RA 484 · 1 versions, from 1950-06-10 (latest in force: 1950-06-10) · <https://
 | Section 3 | [sec-003.md](sec-003.md) | 0 |  |
 | Section 4 | [sec-004.md](sec-004.md) | 0 |  |
 | Section 5 | [sec-005.md](sec-005.md) | 0 |  |
+| Section 6 | [sec-006.md](sec-006.md) | 0 |  |

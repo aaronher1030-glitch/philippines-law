@@ -27,6 +27,7 @@ Act 2643 · 1 versions, from 1916-02-24 (latest in force: 1916-02-24) · <https:
 | Section 20 | [sec-020.md](sec-020.md) | 0 |  |
 | Section 21 | [sec-021.md](sec-021.md) | 0 |  |
 | Section 22 | [sec-022.md](sec-022.md) | 0 |  |
+| Section 23 | [sec-023.md](sec-023.md) | 0 |  |
 | Section 24 | [sec-024.md](sec-024.md) | 0 |  |
 | Section 25 | [sec-025.md](sec-025.md) | 0 |  |
 | Section 26 | [sec-026.md](sec-026.md) | 0 |  |

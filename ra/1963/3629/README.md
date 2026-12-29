@@ -20,5 +20,7 @@ RA 3629 · 1 versions, from 1963-06-22 (latest in force: 1963-06-22) · <https:/
 | Section 13 | [sec-013.md](sec-013.md) | 0 |  |
 | Section 14 | [sec-014.md](sec-014.md) | 0 |  |
 | Section 15 | [sec-015.md](sec-015.md) | 0 |  |
+| Section 16 | [sec-016.md](sec-016.md) | 0 |  |
+| Section 17 | [sec-017.md](sec-017.md) | 0 |  |
 | Section 18 | [sec-018.md](sec-018.md) | 0 |  |
 | Section 19 | [sec-019.md](sec-019.md) | 0 |  |

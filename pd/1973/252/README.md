@@ -25,3 +25,23 @@ PD 252 · 1 versions, from 1973-07-21 (latest in force: 1973-07-21) · <https://
 | Section 18 | [sec-018.md](sec-018.md) | 0 |  |
 | Section 19 | [sec-019.md](sec-019.md) | 0 |  |
 | Section 20 | [sec-020.md](sec-020.md) | 0 |  |
+| Series 2, Section 1 | [series-2/sec-001.md](series-2/sec-001.md) | 0 |  |
+| Series 2, Section 2 | [series-2/sec-002.md](series-2/sec-002.md) | 0 |  |
+| Series 2, Section 3 | [series-2/sec-003.md](series-2/sec-003.md) | 0 |  |
+| Series 2, Section 4 | [series-2/sec-004.md](series-2/sec-004.md) | 0 |  |
+| Series 2, Section 5 | [series-2/sec-005.md](series-2/sec-005.md) | 0 |  |
+| Series 2, Section 6 | [series-2/sec-006.md](series-2/sec-006.md) | 0 |  |
+| Series 2, Section 7 | [series-2/sec-007.md](series-2/sec-007.md) | 0 |  |
+| Series 3, Section 1 | [series-3/sec-001.md](series-3/sec-001.md) | 0 |  |
+| Series 3, Section 2 | [series-3/sec-002.md](series-3/sec-002.md) | 0 |  |
+| Series 3, Section 3 | [series-3/sec-003.md](series-3/sec-003.md) | 0 |  |
+| Series 3, Section 4 | [series-3/sec-004.md](series-3/sec-004.md) | 0 |  |
+| Series 3, Section 5 | [series-3/sec-005.md](series-3/sec-005.md) | 0 |  |
+| Series 3, Section 6 | [series-3/sec-006.md](series-3/sec-006.md) | 0 |  |
+| Series 4, Section 1 | [series-4/sec-001.md](series-4/sec-001.md) | 0 |  |
+| Series 4, Section 2 | [series-4/sec-002.md](series-4/sec-002.md) | 0 |  |
+| Series 4, Section 3 | [series-4/sec-003.md](series-4/sec-003.md) | 0 |  |
+| Series 4, Section 4 | [series-4/sec-004.md](series-4/sec-004.md) | 0 |  |
+| Series 4, Section 5 | [series-4/sec-005.md](series-4/sec-005.md) | 0 |  |
+| Series 5, Section 1 | [series-5/sec-001.md](series-5/sec-001.md) | 0 |  |
+| Series 5, Section 2 | [series-5/sec-002.md](series-5/sec-002.md) | 0 |  |

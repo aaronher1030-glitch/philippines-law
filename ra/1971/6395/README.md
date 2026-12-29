@@ -6,5 +6,4 @@ RA 6395 · 1 versions, from 1971-09-10 (latest in force: 1971-09-10) · <https:/
 | --- | --- | ---: | --- |
 | Preamble | [preamble.md](preamble.md) | 0 |  |
 | Section 1 | [sec-001.md](sec-001.md) | 0 |  |
-| Section 17 | [sec-017.md](sec-017.md) | 0 |  |
-| Section 18 | [sec-018.md](sec-018.md) | 0 |  |
+| Section 2 | [sec-002.md](sec-002.md) | 0 |  |
